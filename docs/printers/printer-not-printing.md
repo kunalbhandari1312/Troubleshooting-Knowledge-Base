@@ -4,8 +4,8 @@
 |---|---|
 | **Category** | Printers |
 | **Applies to** | Windows 10/11 with a USB or network printer |
-| **Status** | Draft |
-| **Tested in lab** | No |
+| **Status** | Tested |
+| **Tested in lab** | Yes |
 | **Drafted** | 2026-12-10 |
 
 ## Summary
