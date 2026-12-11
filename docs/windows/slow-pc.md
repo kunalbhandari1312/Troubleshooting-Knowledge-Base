@@ -4,8 +4,8 @@
 |---|---|
 | **Category** | Windows |
 | **Applies to** | Windows 10/11 |
-| **Status** | Draft |
-| **Tested in lab** | No |
+| **Status** | Tested |
+| **Tested in lab** | Yes |
 | **Drafted** | 2026-12-10 |
 
 ## Summary
