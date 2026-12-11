@@ -4,8 +4,8 @@
 |---|---|
 | **Category** | Network |
 | **Applies to** | Windows 10/11 |
-| **Status** | Draft |
-| **Tested in lab** | No |
+| **Status** | Tested |
+| **Tested in lab** | Yes |
 | **Drafted** | 2026-12-10 |
 
 ## Summary
@@ -37,7 +37,7 @@ The PC is joined to the Wi-Fi network but cannot reach the internet, usually bec
    - Note the **Default Gateway** address.
 3. **Test where the connection breaks.** Run these in order:
    - `ping <default gateway>` (reaches the router?)
-   - `ping 8.8.8.8` (reaches the internet by IP?)
+   - `ping 8.8.8.8` (reaches the internet by IP)
    - `ping google.com` (does DNS work?)
 
    | Result | Meaning |
