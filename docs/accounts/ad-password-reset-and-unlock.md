@@ -4,8 +4,8 @@
 |---|---|
 | **Category** | Accounts |
 | **Applies to** | Windows domain with Active Directory (lab: Windows Server domain controller) |
-| **Status** | Draft |
-| **Tested in lab** | No |
+| **Status** | Tested |
+| **Tested in lab** | Yes |
 | **Drafted** | 2026-12-10 |
 
 ## Summary
