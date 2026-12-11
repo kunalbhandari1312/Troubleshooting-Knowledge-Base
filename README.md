@@ -17,7 +17,6 @@ Step-by-step troubleshooting guides for common L1 IT support issues. Every guide
 
 - [Triage flow](docs/triage-flow.md): how a ticket moves from report to resolution or escalation
 - [Escalation matrix and handoff note](docs/escalation-matrix.md): when to escalate to L2 and what to include
-- [Article template](docs/_template.md): copy this to start a new article
 
 ## Repository layout
 
