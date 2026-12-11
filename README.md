@@ -8,10 +8,10 @@ Step-by-step troubleshooting guides for common L1 IT support issues. Every guide
 
 | Article | Category | Status |
 |---|---|---|
-| [Wi-Fi connected but no internet](docs/network/wifi-connected-no-internet.md) | Network | Draft |
-| [Reset a password and unlock an Active Directory account](docs/accounts/ad-password-reset-and-unlock.md) | Accounts | Draft |
-| [PC running slow](docs/windows/slow-pc.md) | Windows | Draft |
-| [Printer not printing](docs/printers/printer-not-printing.md) | Printers | Draft |
+| [Wi-Fi connected but no internet](docs/network/wifi-connected-no-internet.md) | Network | Tested |
+| [Reset a password and unlock an Active Directory account](docs/accounts/ad-password-reset-and-unlock.md) | Accounts | Tested |
+| [PC running slow](docs/windows/slow-pc.md) | Windows | Tested |
+| [Printer not printing](docs/printers/printer-not-printing.md) | Printers | Tested |
 
 ## Process documents
 
