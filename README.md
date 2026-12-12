@@ -2,8 +2,6 @@
 
 Step-by-step troubleshooting guides for common L1 IT support issues. Every guide uses the same template (symptoms, cause, resolution, verification, escalation) so it can be followed quickly while working a ticket.
 
-> **Status: work in progress.** Articles stay marked **Draft** until each one has been reproduced in a lab VM and has screenshots. Then the status changes to **Tested**.
-
 ## Articles
 
 | Article | Category | Status |
@@ -45,8 +43,17 @@ troubleshooting-knowledge-base/
 
 ## Lab environment
 
-TODO: add your setup here, for example host OS, VirtualBox version, a Windows 10 client VM and a Windows Server domain controller VM.
+**Host machine:** [Device name	LAPTOP-47JRTLLM], 
+[Processor	Intel(R) Celeron(R) N4020 CPU @ 1.10GHz   1.10 GHz], 
+[Installed RAM	4.00 GB], [Windows 11 version 22H2] 
+- **Virtualization:** Oracle VirtualBox [Version 7.2.8 r173730(Qt6.8.0)]
+- **Virtual machines:**
+  - Windows 10 client: [Pro version], [2.00] GB RAM
+  - Windows Server (domain controller): [Version 1809(OS Build 17763.3650)], [2.00] GB RAM
+- **Articles tested on:** ["Windows 10 client VM"],
+- ["Domain Controller VM"]
 
 ## Author
 
-TODO: your name and LinkedIn profile.
+Kunal Bhandari, Technical Support Engineer
+LinkedIn: https://linkedin.com/in/kunal-bhandari-696546211/
