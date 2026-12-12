@@ -48,17 +48,13 @@ troubleshooting-knowledge-base/
 [Installed RAM	4.00 GB],
 [Windows 11 version 22H2] 
 
-- **Virtualization:**
- 
-- Oracle VirtualBox [Version 7.2.8 r173730(Qt6.8.0)]
+- **Virtualization:** Oracle VirtualBox [Version 7.2.8 r173730(Qt6.8.0)]
    
 - **Virtual machines:**
-  
 - Windows 10 client: [Pro version], [2.00] GB RAM
 - Windows Server (domain controller): [Version 1809(OS Build 17763.3650)], [2.00] GB RAM
    
 - **Articles tested on:**
-
 - ["Windows 10 client VM"],
 - ["Domain Controller VM"],
 - [Ticketing System VM]
