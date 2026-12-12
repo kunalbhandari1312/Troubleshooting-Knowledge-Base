@@ -43,9 +43,9 @@ troubleshooting-knowledge-base/
 
 ## Lab environment
 
-**Host machine:** [Device name	LAPTOP-47JRTLLM]
-[Processor	Intel(R) Celeron(R) N4020 CPU @ 1.10GHz   1.10 GHz]
-[Installed RAM	4.00 GB]
+**Host machine:** [Device name	LAPTOP-47JRTLLM],
+[Processor	Intel(R) Celeron(R) N4020 CPU @ 1.10GHz   1.10 GHz],
+[Installed RAM	4.00 GB],
 [Windows 11 version 22H2] 
 
 - **Virtualization:**
