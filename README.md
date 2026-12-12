@@ -57,7 +57,7 @@ troubleshooting-knowledge-base/
 - **Articles tested on:**
 - ["Windows 10 client VM"],
 - ["Domain Controller VM"],
-- [Ticketing System VM]
+- ["Ticketing System VM"]
 
 ## Author
 
