@@ -36,7 +36,7 @@ The PC is joined to the Wi-Fi network but cannot reach the internet, usually bec
    - If the IPv4 address starts with `169.254`, the PC did not get an address from DHCP. Continue to step 4.
    - Note the **Default Gateway** address.
 
-   ![ipconfig /all output](../../assets/screenshots/wifi-no-internet/01-ipconfig-all.png)
+   ![ipconfig /all output](../../assets/screenshots/wifi-no-internet/DC_01-ipconfig-all.png)
        
 3. **Test where the connection breaks.** Run these in order:
    - `ping <default gateway>` (reaches the router?)
@@ -49,7 +49,7 @@ The PC is joined to the Wi-Fi network but cannot reach the internet, usually bec
    | Gateway works, 8.8.8.8 fails | Router, modem or ISP problem |
    | 8.8.8.8 works, google.com fails | DNS problem. Continue to step 4 |
 
-     ![ping test results](../../assets/screenshots/wifi-no-internet/02-ping-tests.png)
+     ![ping test results](../../assets/screenshots/wifi-no-internet/DC_02-ping-tests.png)
      
 5. **Reset the network stack.** Open Command Prompt **as administrator** and run:
    ```
@@ -61,7 +61,7 @@ The PC is joined to the Wi-Fi network but cannot reach the internet, usually bec
    ```
    Restart the PC.
 
-     ![network reset commands](../../assets/screenshots/wifi-no-internet/03-network-reset-commands.png)
+     ![network reset commands](../../assets/screenshots/wifi-no-internet/DC_03-network-reset-commands.png)
    
 7. **Reinstall the network adapter driver.** Open Device Manager, expand **Network adapters**, right-click the Wi-Fi adapter and choose **Uninstall device**, then restart. Windows reinstalls the driver automatically.
 8. **Use Network reset as the last step.** Open **Settings > Network & internet > Advanced network settings > Network reset**.
@@ -76,7 +76,7 @@ The PC is joined to the Wi-Fi network but cannot reach the internet, usually bec
 - Run `ping google.com` and confirm replies
 - Ask the user to confirm it still works after a restart
 
-     ![successful ping](../../assets/screenshots/wifi-no-internet/04-ping-success.png)  
+     ![successful ping](../../assets/screenshots/wifi-no-internet/DC_04-ping-success.png)  
 
 ## Escalate to L2 if
 
