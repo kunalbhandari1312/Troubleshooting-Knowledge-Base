@@ -38,6 +38,7 @@ Domain accounts lock after too many wrong password attempts, and users also forg
 ### Using ADUC
 
 1. On the domain controller or a management PC, open **Active Directory Users and Computers**.
+
 2. Right-click the domain and choose **Find**, then search for the user name.
    ![Find the user in ADUC](../../assets/screenshots/ad-password-reset-and-unlock/01-aduc-find-user.png)
 
@@ -55,11 +56,13 @@ Domain accounts lock after too many wrong password attempts, and users also forg
 
 ```powershell
 # Unlock
-Unlock-ADAccount -Identity jdoe
+Unlock-ADAccount -Identity kbhandari
+![Unlock-ADAccount output](../../assets/screenshots/ad-password-reset-and-unlock/04-powershell-unlock.png)
 
 # Reset the password and force a change at next logon
-Set-ADAccountPassword -Identity jdoe -Reset -NewPassword (Read-Host -AsSecureString "New password")
-Set-ADUser -Identity jdoe -ChangePasswordAtLogon $true
+Set-ADAccountPassword -Identity kbhandari -Reset -NewPassword (Read-Host -AsSecureString "New password")
+Set-ADUser -Identity kbhandari -ChangePasswordAtLogon $true
+![Resetting the password with Set-ADAccountPassword](../../assets/screenshots/ad-password-reset-and-unlock/08-powershell-reset-password.png)
 ```
 
 > **Warning:** Never send passwords in plain text over chat or email. Follow your organization's policy.
