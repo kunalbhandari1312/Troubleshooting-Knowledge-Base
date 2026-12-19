@@ -47,7 +47,7 @@ Domain accounts lock after too many wrong password attempts, and users also forg
 **Note:** The **Unlock account** checkbox only appears when the account is actually locked out.
 
 4. To **reset the password**: right-click the user, choose **Reset Password**, enter a temporary password, tick **User must change password at next logon**, and tick **Unlock the user's account** if it is locked.
-   ![Reset Password window](images/03-aduc-reset-password.png)
+   ![Reset Password window](../../assets/screenshots/ad-password-reset-and-unlock/03-aduc-reset-password.png)
 
 5. Give the temporary password to the user through the approved secure channel.
 
