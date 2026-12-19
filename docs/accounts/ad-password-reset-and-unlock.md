@@ -15,7 +15,11 @@ Domain accounts lock after too many wrong password attempts, and users also forg
 ## Symptoms
 
 - "The user name or password is incorrect" at login
+   ![Wrong password error on the sign-in screen](../../assets/screenshots/ad-password-reset-and-unlock/06-client-wrong-password.png)
+
 - "The referenced account is currently locked out"
+   ![Account locked out error on the sign-in screen](../../assets/screenshots/ad-password-reset-and-unlock/07-client-account-locked.png)
+
 - User cannot sign in on any domain PC
 
 ## Environment
