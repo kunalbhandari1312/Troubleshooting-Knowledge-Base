@@ -63,6 +63,7 @@ Unlock-ADAccount -Identity kbhandari
 Set-ADAccountPassword -Identity kbhandari -Reset -NewPassword (Read-Host -AsSecureString "New password")
 Set-ADUser -Identity kbhandari -ChangePasswordAtLogon $true
 ![Resetting the password with Set-ADAccountPassword](../../assets/screenshots/ad-password-reset-and-unlock/08-powershell-reset-password.png)
+
 **Note:** These commands print nothing when they succeed. Only errors are shown.
 ```
 
@@ -75,8 +76,9 @@ Set-ADUser -Identity kbhandari -ChangePasswordAtLogon $true
 - Ask the user to sign in
 - Check the account status:
   ```powershell
-  Get-ADUser jdoe -Properties LockedOut, PasswordLastSet | Select Name, LockedOut, PasswordLastSet
+  Get-ADUser kbhandari -Properties LockedOut, PasswordLastSet | Select Name, LockedOut, PasswordLastSet
   ```
+     ![Get-ADUser showing LockedOut as False](../../assets/screenshots/ad-password-reset-and-unlock/05-get-aduser-verify.png)
   `LockedOut` should be `False`.
 
 ## Escalate to L2 if
