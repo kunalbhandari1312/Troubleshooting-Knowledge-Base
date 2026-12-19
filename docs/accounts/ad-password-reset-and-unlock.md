@@ -63,6 +63,7 @@ Unlock-ADAccount -Identity kbhandari
 Set-ADAccountPassword -Identity kbhandari -Reset -NewPassword (Read-Host -AsSecureString "New password")
 Set-ADUser -Identity kbhandari -ChangePasswordAtLogon $true
 ![Resetting the password with Set-ADAccountPassword](../../assets/screenshots/ad-password-reset-and-unlock/08-powershell-reset-password.png)
+**Note:** These commands print nothing when they succeed. Only errors are shown.
 ```
 
 > **Warning:** Never send passwords in plain text over chat or email. Follow your organization's policy.
