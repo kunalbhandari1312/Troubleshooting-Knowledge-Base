@@ -39,8 +39,16 @@ Domain accounts lock after too many wrong password attempts, and users also forg
 
 1. On the domain controller or a management PC, open **Active Directory Users and Computers**.
 2. Right-click the domain and choose **Find**, then search for the user name.
+   ![Find the user in ADUC](../../assets/screenshots/ad-password-reset-and-unlock/01-aduc-find-user.png)
+
 3. To **unlock**: open the user, go to the **Account** tab and tick **Unlock account**, then click **OK**.
+   ![Unlock account checkbox on the Account tab](../../assets/screenshots/ad-password-reset-and-unlock/02-aduc-unlock-account.png)
+
+**Note:** The **Unlock account** checkbox only appears when the account is actually locked out.
+
 4. To **reset the password**: right-click the user, choose **Reset Password**, enter a temporary password, tick **User must change password at next logon**, and tick **Unlock the user's account** if it is locked.
+   ![Reset Password window](images/03-aduc-reset-password.png)
+
 5. Give the temporary password to the user through the approved secure channel.
 
 ### Using PowerShell
