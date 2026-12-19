@@ -70,6 +70,7 @@ Set-ADUser -Identity kbhandari -ChangePasswordAtLogon $true
 > **Warning:** Never send passwords in plain text over chat or email. Follow your organization's policy.
 
 **Expected result:** the user signs in with the temporary password and is asked to set a new one.
+   ![Prompt to change the password at first sign-in](../../assets/screenshots/ad-password-reset-and-unlock/09-client-must-change-password.png)
 
 ## Verification
 
