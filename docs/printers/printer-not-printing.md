@@ -26,6 +26,7 @@ Printing usually fails because of a stuck print job, the wrong printer being sel
 ## Quick checks
 
 1. Check the printer: power on, paper loaded, no paper jam, no error lights or messages.
+   ![](../../assets/screenshots/printer-not-printing/01-printers-and-scanners-list.png)
 2. For a USB printer, check the cable. For a network printer, check that it has a network connection.
 3. Check that the user selected the correct printer, then print a test page from **Settings > Bluetooth & devices > Printers & scanners > (printer) > Print a test page**.
 4. Check whether the printer is shown as **Offline**.
