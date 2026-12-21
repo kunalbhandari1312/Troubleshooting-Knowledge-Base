@@ -66,7 +66,8 @@ Printing usually fails because of a stuck print job, the wrong printer being sel
 > **Warning:** Clearing the spooler folder deletes all waiting print jobs for every user of that PC. Tell the user first.
 
 
- **Expected result:**
+  **Expected result:**
+ 
    ![](../../assets/screenshots/printer-not-printing/11-print-test-page-dialog.png)
  the test page prints.
 
