@@ -5,7 +5,7 @@
 | **Category** | Printers |
 | **Applies to** | Windows 10/11 with a USB or network printer |
 | **Status** | Tested |
-| **Tested in lab** | Yes |
+| **Tested in lab** | Yes("Tested with a virtual printer (Microsoft Print to PDF) and a simulated offline network printer.") |
 | **Drafted** | 2026-12-10 |
 
 ## Summary
